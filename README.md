@@ -11,7 +11,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=tanmaytuliofficial&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/tanmaytuliofficial?style=for-the-badge&logo=github&color=181717)
 [![Instagram](https://img.shields.io/badge/Instagram-thetanmaytuli-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/thetanmaytuli)
-[![Website](https://img.shields.io/badge/Website-aetherixcode.pages.dev-0A66C2?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://aetherixcode.pages.dev)
+
 
 </div>
 
@@ -24,7 +24,7 @@
 - 🚀 Founder of **Scalyth**, an AI Business Operating System for SMB founders and early-stage startups
 - 🧪 Co-founder of **HackLab**, building tools and community for student builders
 - 🎙️ Host of **Founder Mode Show**
-- 🎯 Currently preparing for **Google Summer of Code 2027**
+
 
 ---
 
@@ -33,9 +33,9 @@
 | Project | What it is |
 |---|---|
 | **Scalyth** | AI Business OS that helps SMB founders and early-stage startups run operations |
-| **HackLab Treasury OS** | Full-stack financial operating system for the HackLab group |
+| **HackLab** | A Complete Hackathon Community |
 | **[MediKiosk](https://github.com/tanmaytuliofficial/Medikiosk)** | AI-powered patient case-taking and clinical intake platform (Smart India Hackathon entry) |
-| **ColdBank** | Solar-powered cold storage for off-grid farmers (climate-tech challenge entry) |
+
 
 ---
 
