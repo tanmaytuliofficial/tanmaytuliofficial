@@ -19,7 +19,7 @@
 
 ## 👋 Hey, I'm Tanmay
 
-18-year-old first-year BTech student and founder from India. I build **production-ready, polished products**: web apps, dashboards, automation tools and pitch decks. I like shipping fast and then making it look good.
+18-year-old founder from India. I build **production-ready, polished products**: web apps, dashboards, automation tools and pitch decks. I like shipping fast and then making it look good.
 
 - 🚀 Founder of **Scalyth**, an AI Business Operating System for SMB founders and early-stage startups
 - 🧪 Co-founder of **HackLab**, building tools and community for student builders
